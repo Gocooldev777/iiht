@@ -1,0 +1,552 @@
+### **1. What is the primary role of AWS in a Kubernetes setup?**
+
+A. Run containers
+B. Provide virtualization and cloud infrastructure
+C. Replace Docker
+D. Act as Kubernetes Control Plane
+
+✅ **Answer: B**
+
+---
+
+### **2. Docker is mainly responsible for which function?**
+
+A. Scheduling pods
+B. Infrastructure provisioning
+C. Packaging applications into containers
+D. Service discovery
+
+✅ **Answer: C**
+
+---
+
+### **3. Kubernetes is best described as:**
+
+A. A container runtime
+B. A CI/CD tool
+C. A container orchestration platform
+D. A cloud provider
+
+✅ **Answer: C**
+
+---
+
+### **4. Why do we use Kubernetes instead of running containers manually?**
+
+A. Containers can’t restart
+B. Kubernetes provides orchestration, self-healing, scaling
+C. Docker is deprecated
+D. Kubernetes runs faster
+
+✅ **Answer: B**
+
+---
+
+### **5. What is a VPC in AWS?**
+
+A. Virtual Pod Cluster
+B. Virtual Private Cloud
+C. Virtual Process Container
+D. Virtual Public Cluster
+
+✅ **Answer: B**
+
+---
+
+### **6. What does a subnet represent in a VPC?**
+
+A. A virtual firewall
+B. A CIDR-based IP range inside a VPC
+C. A routing engine
+D. A NAT gateway
+
+✅ **Answer: B**
+
+---
+
+### **7. What is the purpose of an Internet Gateway (IGW)?**
+
+A. Connect EC2 instances privately
+B. Enable internet access for VPC
+C. Provide DNS
+D. Encrypt traffic
+
+✅ **Answer: B**
+
+---
+
+### **8. Which AWS component controls traffic flow between subnets?**
+
+A. Security Group
+B. Route Table
+C. IAM Role
+D. Load Balancer
+
+✅ **Answer: B**
+
+---
+
+### **9. Security Groups operate at which level?**
+
+A. Subnet level
+B. VPC level
+C. Instance level
+D. Region level
+
+✅ **Answer: C**
+
+---
+
+### **10. Why must all Kubernetes nodes be in the same VPC?**
+
+A. For billing reasons
+B. For pod-to-pod networking and routing
+C. AWS limitation
+D. kubeadm requirement
+
+✅ **Answer: B**
+
+---
+
+### **11. Which component stores the cluster state?**
+
+A. API Server
+B. Scheduler
+C. etcd
+D. kubelet
+
+✅ **Answer: C**
+
+---
+
+### **12. What is the main responsibility of the API Server?**
+
+A. Run pods
+B. Expose Kubernetes API and validate requests
+C. Schedule workloads
+D. Store logs
+
+✅ **Answer: B**
+
+---
+
+### **13. What does the Scheduler do?**
+
+A. Starts containers
+B. Assigns pods to nodes
+C. Manages networking
+D. Handles storage
+
+✅ **Answer: B**
+
+---
+
+### **14. Controller Manager is responsible for:**
+
+A. Enforcing desired state
+B. Routing traffic
+C. Running containers
+D. DNS resolution
+
+✅ **Answer: A**
+
+---
+
+### **15. Why is kubeadm used in real organizations?**
+
+A. It’s easier than managed Kubernetes
+B. It provides standardized, upstream Kubernetes bootstrap
+C. It replaces cloud providers
+D. It installs applications
+
+✅ **Answer: B**
+
+---
+
+### **16. What happens during `kubeadm init`?**
+
+A. Worker nodes join
+B. Control plane components are bootstrapped
+C. Pods are deployed
+D. CNI is installed
+
+✅ **Answer: B**
+
+---
+
+### **17. Why is Pod CIDR required during kubeadm init?**
+
+A. For Service IPs
+B. For pod-to-pod networking
+C. For DNS
+D. For storage
+
+✅ **Answer: B**
+
+---
+
+### **18. Why is CNI mandatory in Kubernetes?**
+
+A. Kubernetes provides networking by default
+B. Pods cannot communicate without CNI
+C. Only for cloud clusters
+D. Only for ingress
+
+✅ **Answer: B**
+
+---
+
+### **19. kube-proxy runs as:**
+
+A. Deployment
+B. StatefulSet
+C. DaemonSet
+D. Job
+
+✅ **Answer: C**
+
+---
+
+### **20. Calico primarily provides:**
+
+A. Storage
+B. Networking and NetworkPolicy
+C. Ingress
+D. Logging
+
+✅ **Answer: B**
+
+---
+
+### **21. Why are naked pods not recommended in production?**
+
+A. They can’t use volumes
+B. They don’t support networking
+C. No self-healing
+D. They are slow
+
+✅ **Answer: C**
+
+---
+
+### **22. Which controller ensures pod replicas?**
+
+A. Deployment
+B. ReplicaSet
+C. StatefulSet
+D. DaemonSet
+
+✅ **Answer: B**
+
+---
+
+### **23. Deployment mainly adds which capability over ReplicaSet?**
+
+A. Storage
+B. Rolling updates and rollback
+C. Networking
+D. Security
+
+✅ **Answer: B**
+
+---
+
+### **24. Labels are used for:**
+
+A. Security
+B. Logging
+C. Selecting and grouping objects
+D. Scheduling
+
+✅ **Answer: C**
+
+---
+
+### **25. ClusterIP is:**
+
+A. Node-level IP
+B. External IP
+C. Internal virtual service IP
+D. Pod IP
+
+✅ **Answer: C**
+
+---
+
+### **26. How does Kubernetes resolve service names?**
+
+A. kube-proxy
+B. CoreDNS
+C. etcd
+D. API Server
+
+✅ **Answer: B**
+
+---
+
+### **27. NodePort exposes service on:**
+
+A. Pod IP
+B. ClusterIP
+C. NodeIP:Port
+D. LoadBalancer IP
+
+✅ **Answer: C**
+
+---
+
+### **28. kube-proxy works mainly using:**
+
+A. iptables / IPVS
+B. DNS
+C. TLS
+D. CNI
+
+✅ **Answer: A**
+
+---
+
+### **29. Why is ClusterIP not internet-exposed?**
+
+A. Security policy
+B. No node-level binding
+C. DNS limitation
+D. TLS missing
+
+✅ **Answer: B**
+
+---
+
+### **30. LoadBalancer service on bare metal requires:**
+
+A. Cloud provider
+B. MetalLB
+C. Ingress only
+D. NAT Gateway
+
+✅ **Answer: B**
+
+---
+
+### **31. Why are containers considered ephemeral?**
+
+A. They are slow
+B. They don’t support storage
+C. They can be recreated anytime
+D. They are immutable
+
+✅ **Answer: C**
+
+---
+
+### **32. What does a PVC represent?**
+
+A. Physical disk
+B. Storage request abstraction
+C. Mounted volume
+D. Cloud disk
+
+✅ **Answer: B**
+
+---
+
+### **33. CSI drivers enable:**
+
+A. Networking
+B. Storage plugins integration
+C. Scheduling
+D. Logging
+
+✅ **Answer: B**
+
+---
+
+### **34. Where does persistent data physically live?**
+
+A. Pod
+B. Container
+C. Node disk / EBS
+D. etcd
+
+✅ **Answer: C**
+
+---
+
+### **35. Why are StatefulSets used for databases?**
+
+A. Faster startup
+B. Ordered identity & stable storage
+C. Better networking
+D. Lower cost
+
+✅ **Answer: B**
+
+---
+
+### **36. DaemonSets are best suited for:**
+
+A. Databases
+B. One-time tasks
+C. Node-level services
+D. Frontend apps
+
+✅ **Answer: C**
+
+---
+
+### **37. CNI is responsible for:**
+
+A. Service routing
+B. Pod IP allocation & routing
+C. Load balancing
+D. DNS
+
+✅ **Answer: B**
+
+---
+
+### **38. kube-proxy is responsible for:**
+
+A. Pod networking
+B. Service traffic routing
+C. Storage
+D. Scheduling
+
+✅ **Answer: B**
+
+---
+
+### **39. Jobs differ from Deployments because Jobs:**
+
+A. Never restart
+B. Run until completion
+C. Use StatefulSet
+D. Don’t use pods
+
+✅ **Answer: B**
+
+---
+
+### **40. iptables inspection helps debug:**
+
+A. Storage issues
+B. Service networking
+C. DNS resolution
+D. CPU pinning
+
+✅ **Answer: B**
+
+---
+
+### **41. Why does Ingress exist?**
+
+A. Replace Services
+B. Expose HTTP/HTTPS with routing rules
+C. Provide storage
+D. Improve pod speed
+
+✅ **Answer: B**
+
+---
+
+### **42. MetalLB provides:**
+
+A. Pod IPs
+B. Node IPs
+C. LoadBalancer IPs on bare metal
+D. DNS
+
+✅ **Answer: C**
+
+---
+
+### **43. Rancher primarily helps with:**
+
+A. Running containers
+B. Multi-cluster Kubernetes management
+C. Networking
+D. Storage
+
+✅ **Answer: B**
+
+---
+
+### **44. Rancher agents run on:**
+
+A. Control plane only
+B. Worker nodes
+C. Client machines
+D. Load balancers
+
+✅ **Answer: B**
+
+---
+
+### **45. Prometheus is mainly used for:**
+
+A. Logging
+B. Metrics collection
+C. Tracing
+D. Alerts only
+
+✅ **Answer: B**
+
+---
+
+### **46. HugePages are used to:**
+
+A. Increase storage
+B. Reduce memory TLB misses
+C. Improve DNS
+D. Enable SR-IOV
+
+✅ **Answer: B**
+
+---
+
+### **47. CPU pinning ensures:**
+
+A. Higher memory
+B. Dedicated CPU cores to workloads
+C. Better networking
+D. Faster disk IO
+
+✅ **Answer: B**
+
+---
+
+### **48. NUMA awareness helps with:**
+
+A. Scheduling pods
+B. Memory locality and performance
+C. DNS resolution
+D. Ingress routing
+
+✅ **Answer: B**
+
+---
+
+### **49. Multus CNI allows:**
+
+A. Multiple clusters
+B. Multiple CNIs per pod
+C. Multiple namespaces
+D. Multiple nodes
+
+✅ **Answer: B**
+
+---
+
+### **50. CNDP is mainly designed for:**
+
+A. Web applications
+B. High-performance packet processing
+C. Storage systems
+D. Monitoring
+
+✅ **Answer: B**
+
+* **Hands-on MCQs (log snippets, YAML-based questions)**
+* **Separate CNDP / Networking-only MCQs**
+
+Just tell me 👍
